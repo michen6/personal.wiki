@@ -1,5 +1,5 @@
 # Programming Style
-* _The art of Readable Cod_e by Dustin Boswell & Trevor Foucher
+* _The art of Readable Code_ by Dustin Boswell & Trevor Foucher
 
 
 
