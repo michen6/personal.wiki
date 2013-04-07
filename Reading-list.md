@@ -1,16 +1,16 @@
 # Programming Style
-_The art of Readable Cod_e by Dustin Boswell & Trevor Foucher
+* _The art of Readable Cod_e by Dustin Boswell & Trevor Foucher
 
 
 
 # Machine Learning
-_Machine Learning_ by Tom Mitchell
+* _Machine Learning_ by Tom Mitchell
 
 
 
 # Data Mining
-_Data Mining Concepts and Techniques_ by Jiawei Han & Micheline Kamber
-_Data Mining: Practical Machine Learning Tools and Techniques_ by Ian H. Witten, Eibe Frank & Mark A. Hall
+* _Data Mining Concepts and Techniques_ by Jiawei Han & Micheline Kamber
+* _Data Mining: Practical Machine Learning Tools and Techniques_ by Ian H. Witten, Eibe Frank & Mark A. Hall
 
 # Natual Language Processing
-_Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition 2/ed_ by Daniel Jurafsky & James H. Martinin
+* _Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition 2/ed_ by Daniel Jurafsky & James H. Martinin
