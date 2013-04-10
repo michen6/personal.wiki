@@ -2,6 +2,7 @@ This is a list of books that you should read
 
 ## Programming Style
 * _The art of Readable Code_ by Dustin Boswell & Trevor Foucher
+* _Clean Code_ by Robert C. Martin
 
 
 
@@ -18,5 +19,5 @@ This is a list of books that you should read
 * _Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition 2/ed_ by Daniel Jurafsky & James H. Martinin
 
 ## R
-_R in Actions_ by Robert Kabacoff
-_R Cookbook_ by Paul Teetor
+* _R in Actions_ by Robert Kabacoff
+* _R Cookbook_ by Paul Teetor
