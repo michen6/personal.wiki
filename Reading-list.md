@@ -1,5 +1,7 @@
 # Book
 
+This is a list of books that you should read
+
 ## Programming Style
 * _The art of Readable Code_ by Dustin Boswell & Trevor Foucher
 
