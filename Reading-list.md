@@ -8,12 +8,14 @@ This is a list of books that you should read
 
 ## Machine Learning
 * _Machine Learning_ by Tom Mitchell
-
+* _Machine Learning: An Artificial Intelligence Approach_ by Ryszard S. Michalski, Jaime G. Carbonell, Tom M. Mitchell
+* _Pattern Recognition and Machine Learning_ by Christopher M. Bishop
 
 
 ## Data Mining
 * _Data Mining Concepts and Techniques_ by Jiawei Han & Micheline Kamber
 * _Data Mining: Practical Machine Learning Tools and Techniques_ by Ian H. Witten, Eibe Frank & Mark A. Hall
+
 
 ## Natual Language Processing
 * _Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition 2/ed_ by Daniel Jurafsky & James H. Martinin
