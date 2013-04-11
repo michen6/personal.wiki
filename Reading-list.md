@@ -11,6 +11,8 @@ This is a list of books that you should read
 * _Machine Learning: An Artificial Intelligence Approach_ by Ryszard S. Michalski, Jaime G. Carbonell, Tom M. Mitchell
 * _Pattern Recognition and Machine Learning_ by Christopher M. Bishop
 
+* _Feature Extraction_ by Isabelle Guyon, Steve Gunn, Masoud Nikravesh, Lofti A. Zadeh
+
 
 ## Data Mining
 * _Data Mining Concepts and Techniques_ by Jiawei Han & Micheline Kamber
