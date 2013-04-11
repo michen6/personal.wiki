@@ -16,6 +16,8 @@ This is a list of books that you should read
 * _Data Mining Concepts and Techniques_ by Jiawei Han & Micheline Kamber
 * _Data Mining: Practical Machine Learning Tools and Techniques_ by Ian H. Witten, Eibe Frank & Mark A. Hall
 
+## Statistics
+* _Statistical Learning Theory_ by Vladimir N. Vapnik
 
 ## Natual Language Processing
 * _Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition 2/ed_ by Daniel Jurafsky & James H. Martinin
