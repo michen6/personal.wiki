@@ -4,8 +4,6 @@ This is a list of books that you should read
 * _The art of Readable Code_ by Dustin Boswell & Trevor Foucher
 * _Clean Code_ by Robert C. Martin
 
-
-
 ## Machine Learning
 * _Machine Learning_ by Tom Mitchell
 * _Machine Learning: An Artificial Intelligence Approach_ by Ryszard S. Michalski, Jaime G. Carbonell, Tom M. Mitchell
@@ -17,6 +15,7 @@ This is a list of books that you should read
 ## Data Mining
 * _Data Mining Concepts and Techniques_ by Jiawei Han & Micheline Kamber
 * _Data Mining: Practical Machine Learning Tools and Techniques_ by Ian H. Witten, Eibe Frank & Mark A. Hall
+* _Introduction To Data Mining_ by Pang-Ning Tan, Michael Steinbach, Vipin Kumar
 
 ## Statistics
 * _Statistical Learning Theory_ by Vladimir N. Vapnik
