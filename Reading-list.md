@@ -1,5 +1,17 @@
 This is a list of books that you should read
 
+# Mathematics
+
+## Calculus
+* _Calculus_ (9th Edition) by Ron Larson, Bruce H. Edwards
+* [_Elementary Calculus: An Approach Using Infinitesimals_](http://www.math.wisc.edu/~keisler/calc.html) by Jerome H. Keisler 
+
+## Statistics
+* _Statistical Learning Theory_ by Vladimir N. Vapnik
+* _Probability and Statistics_ (4th Edition) by Morris H. Degroot and Mark J. Schervish
+* [_The Elements of Statistical Learning: Data Mining, Inference, and Prediction_](http://www-stat.stanford.edu/~tibs/ElemStatLearn/) (2nd edition) by Trevor Hastie, Robert Tibshirani & Jerome Friedman
+* [_NIST/SEMATECH e-Handbook of Statistical Methods_](http://www.itl.nist.gov/div898/handbook/index.htm) by NIST
+
 # Learning Theory
 
 ## Machine Learning
@@ -14,12 +26,6 @@ This is a list of books that you should read
 * _Data Mining Concepts and Techniques_ (3rd edition) by Jiawei Han & Micheline Kamber
 * _Data Mining: Practical Machine Learning Tools and Techniques_ (3rd edition) by Ian H. Witten, Eibe Frank & Mark A. Hall
 * _Introduction To Data Mining_ by Pang-Ning Tan, Michael Steinbach, Vipin Kumar
-
-## Statistics
-* _Statistical Learning Theory_ by Vladimir N. Vapnik
-* _Probability and Statistics_ (4th Edition) by Morris H. Degroot and Mark J. Schervish
-* [_The Elements of Statistical Learning: Data Mining, Inference, and Prediction_](http://www-stat.stanford.edu/~tibs/ElemStatLearn/) (2nd edition) by Trevor Hastie, Robert Tibshirani & Jerome Friedman
-* [_NIST/SEMATECH e-Handbook of Statistical Methods_](http://www.itl.nist.gov/div898/handbook/index.htm) by NIST
 
 ## Natual Language Processing
 * _Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition_ (2nd Edition) by Daniel Jurafsky & James H. Martinin
