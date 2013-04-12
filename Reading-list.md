@@ -45,6 +45,7 @@ This is a list of books that you should read
 ## C++
 * _The C++ Programming Language_ (4th Edition) by Bjarne Stroustrup
 * _C++ Primer_ (5th Edition) by Stanley B. Lippman, Josée Lajoie and Barbara E. Moo
+* _Effective C++: 55 Specific Ways to Improve Your Programs and Designs_ (3rd Edition) by Scott Meyers
 
 ## R
 * _R in Actions_ by Robert Kabacoff
