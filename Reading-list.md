@@ -20,6 +20,7 @@ This is a list of books that you should read
 ## Statistics
 * _Statistical Learning Theory_ by Vladimir N. Vapnik
 * _Probability and Statistics (4th edition)_ by Morris H. Degroot and Mark J. Schervish
+* [_NIST/SEMATECH e-Handbook of Statistical Methods_](http://www.itl.nist.gov/div898/handbook/index.htm) by NIST
 
 ## Natual Language Processing
 * _Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition (2nd edition)_ by Daniel Jurafsky & James H. Martinin
