@@ -47,6 +47,11 @@ This is a list of books that you should read
 * _R Cookbook_ by Paul Teetor
 * [_R Tutorial with Bayesian Statistics Using OpenBUGS_](http://www.r-tutor.com/content/r-tutorial-ebook) by Chi Yau
 
-# Networking
+# System and Network
 ## Computer Networks
 * _Computer Networks_ (5th Edition) by Andrew S. Tanenbaum
+
+## Operating Systems
+* _Operating Systems Design and Implementation_ (3rd Edition) by Andrew S. Tanenbaum
+* _Modern Operating Systems_ (3rd Edition) by Andrew S. Tanenbaum
+* _Internals and Design Principles_ (7th Edition) by William Stallings
