@@ -13,13 +13,14 @@ This is a list of books that you should read
 
 
 ## Data Mining
-* _Data Mining Concepts and Techniques_ by Jiawei Han & Micheline Kamber
-* _Data Mining: Practical Machine Learning Tools and Techniques_ by Ian H. Witten, Eibe Frank & Mark A. Hall
+* _Data Mining Concepts and Techniques_ (3rd edition) by Jiawei Han & Micheline Kamber
+* _Data Mining: Practical Machine Learning Tools and Techniques_ (3rd edition) by Ian H. Witten, Eibe Frank & Mark A. Hall
 * _Introduction To Data Mining_ by Pang-Ning Tan, Michael Steinbach, Vipin Kumar
 
 ## Statistics
 * _Statistical Learning Theory_ by Vladimir N. Vapnik
 * _Probability and Statistics_ (4th Edition) by Morris H. Degroot and Mark J. Schervish
+* [_The Elements of Statistical Learning: Data Mining, Inference, and Prediction_](http://www-stat.stanford.edu/~tibs/ElemStatLearn/) (2nd edition) by Trevor Hastie, Robert Tibshirani & Jerome Friedman
 * [_NIST/SEMATECH e-Handbook of Statistical Methods_](http://www.itl.nist.gov/div898/handbook/index.htm) by NIST
 
 ## Natual Language Processing
