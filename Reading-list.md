@@ -26,7 +26,7 @@ This is a list of books that you should read
 * _Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition_ (2nd Edition) by Daniel Jurafsky & James H. Martinin
 
 ## JAVA
-* _Thinking in Java (4th edition)_ by Bruce Eckel
+* _Thinking in Java_ (4th edition) by Bruce Eckel
 * _Core Java, Volume 1 - Fundamentals_ (8th Edition) by Cay S. Horstmann, Gary Cornell
 * _Core Java, Volume 2 - Advanced.Features_ (8th Edition) by Cay S. Horstmann, Gary Cornell
 * _Effective Java_ (2nd Edition) by Joshua Bloch
