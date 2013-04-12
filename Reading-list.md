@@ -30,11 +30,14 @@ This is a list of books that you should read
 ## Natual Language Processing
 * _Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition_ (2nd Edition) by Daniel Jurafsky & James H. Martinin
 
-# Programming
+# Software
 
 ## Programming Style
 * _The art of Readable Code_ by Dustin Boswell & Trevor Foucher
 * _Clean Code_ by Robert C. Martin
+
+## Software Engineering
+* _Design Patterns: Elements of Reusable Object-Oriented Software_ by Erich Gamma, Richard Helm, Ralph Johnson and John Vlissides
 
 ## JAVA
 * _Thinking in Java_ (4th edition) by Bruce Eckel
