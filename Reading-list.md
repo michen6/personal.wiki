@@ -54,6 +54,7 @@ This is a list of books that you should read
 
 ## Scala
 * _Programming in Scala: A Comprehensive Step-by-Step Guide_ (2nd Edition) by Martin Odersky, Lex Spoon and Bill Venners
+* _Scala for the Impatient_ by Cay S. Horstmann
 
 # System and Network
 ## Computer Networks
