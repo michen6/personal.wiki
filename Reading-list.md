@@ -26,5 +26,5 @@ This is a list of books that you should read
 ## R
 * _R in Actions_ by Robert Kabacoff
 * _R Cookbook_ by Paul Teetor
-* _R Tutorial with Bayesian Statistics Using OpenBUGS_ by [Chi Yau]
+* [_R Tutorial with Bayesian Statistics Using OpenBUGS_] by Chi Yau
 (http://www.r-tutor.com/content/r-tutorial-ebook)
