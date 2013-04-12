@@ -19,11 +19,17 @@ This is a list of books that you should read
 
 ## Statistics
 * _Statistical Learning Theory_ by Vladimir N. Vapnik
-* _Probability and Statistics (4th edition)_ by Morris H. Degroot and Mark J. Schervish
+* _Probability and Statistics (4th Edition)_ by Morris H. Degroot and Mark J. Schervish
 * [_NIST/SEMATECH e-Handbook of Statistical Methods_](http://www.itl.nist.gov/div898/handbook/index.htm) by NIST
 
 ## Natual Language Processing
-* _Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition (2nd edition)_ by Daniel Jurafsky & James H. Martinin
+* _Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition (2nd Edition)_ by Daniel Jurafsky & James H. Martinin
+
+## JAVA
+* _Thinking in Java (4th edition)_ by Bruce Eckel
+* _Core Java, Volume 1 - Fundamentals (8th Edition)_ by Cay S. Horstmann, Gary Cornell
+* _Core Java, Volume 2 - Advanced.Features (8th Edition)_ by Cay S. Horstmann, Gary Cornell
+* _Effective Java (2nd Edition)_ by Joshua Bloch
 
 ## R
 * _R in Actions_ by Robert Kabacoff
