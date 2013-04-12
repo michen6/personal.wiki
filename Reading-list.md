@@ -42,6 +42,10 @@ This is a list of books that you should read
 * _Core Java, Volume 2: Advanced Features_ (8th Edition) by Cay S. Horstmann, Gary Cornell
 * _Effective Java_ (2nd Edition) by Joshua Bloch
 
+## C++
+* _The C++ Programming Language_ (4th Edition) by Bjarne Stroustrup
+* _C++ Primer_ (5th Edition) by Stanley B. Lippman, Josée Lajoie and Barbara E. Moo
+
 ## R
 * _R in Actions_ by Robert Kabacoff
 * _R Cookbook_ by Paul Teetor
