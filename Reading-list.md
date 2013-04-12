@@ -52,6 +52,9 @@ This is a list of books that you should read
 * _R Cookbook_ by Paul Teetor
 * [_R Tutorial with Bayesian Statistics Using OpenBUGS_](http://www.r-tutor.com/content/r-tutorial-ebook) by Chi Yau
 
+## Scala
+* _Programming in Scala: A Comprehensive Step-by-Step Guide_ (2nd Edition) by Martin Odersky, Lex Spoon and Bill Venners
+
 # System and Network
 ## Computer Networks
 * _Computer Networks_ (5th Edition) by Andrew S. Tanenbaum
