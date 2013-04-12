@@ -1,8 +1,6 @@
 This is a list of books that you should read
 
-## Programming Style
-* _The art of Readable Code_ by Dustin Boswell & Trevor Foucher
-* _Clean Code_ by Robert C. Martin
+# Learning Theory
 
 ## Machine Learning
 * _Machine Learning_ by Tom Mitchell
@@ -26,6 +24,12 @@ This is a list of books that you should read
 ## Natual Language Processing
 * _Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition_ (2nd Edition) by Daniel Jurafsky & James H. Martinin
 
+# Programming
+
+## Programming Style
+* _The art of Readable Code_ by Dustin Boswell & Trevor Foucher
+* _Clean Code_ by Robert C. Martin
+
 ## JAVA
 * _Thinking in Java_ (4th edition) by Bruce Eckel
 * _Core Java, Volume 1: Fundamentals_ (8th Edition) by Cay S. Horstmann, Gary Cornell
@@ -36,3 +40,7 @@ This is a list of books that you should read
 * _R in Actions_ by Robert Kabacoff
 * _R Cookbook_ by Paul Teetor
 * [_R Tutorial with Bayesian Statistics Using OpenBUGS_](http://www.r-tutor.com/content/r-tutorial-ebook) by Chi Yau
+
+# Networking
+## Computer Networks
+* _Computer Networks_ (5th Edition) by Andrew S. Tanenbaum
