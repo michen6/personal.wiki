@@ -1,0 +1,11 @@
+# Mathematics
+
+## Calculus
+* _Calculus_ (9th Edition) by Ron Larson, Bruce H. Edwards
+* [_Elementary Calculus: An Approach Using Infinitesimals_](http://www.math.wisc.edu/~keisler/calc.html) by Jerome H. Keisler 
+
+## Statistics
+* _Statistical Learning Theory_ by Vladimir N. Vapnik
+* _Probability and Statistics_ (4th Edition) by Morris H. Degroot and Mark J. Schervish
+* [_The Elements of Statistical Learning: Data Mining, Inference, and Prediction_](http://www-stat.stanford.edu/~tibs/ElemStatLearn/) (2nd edition) by Trevor Hastie, Robert Tibshirani & Jerome Friedman
+* [_NIST/SEMATECH e-Handbook of Statistical Methods_](http://www.itl.nist.gov/div898/handbook/index.htm) by NIST
