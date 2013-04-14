@@ -1,0 +1,15 @@
+## Machine Learning
+* _Machine Learning_ by Tom Mitchell
+* _Machine Learning: An Artificial Intelligence Approach_ by Ryszard S. Michalski, Jaime G. Carbonell, Tom M. Mitchell
+* _Pattern Recognition and Machine Learning_ by Christopher M. Bishop
+
+* _Feature Extraction: Foundations and Applications (Studies in Fuzziness and Soft Computing)_ by Isabelle Guyon, Steve Gunn, Masoud Nikravesh, Lofti A. Zadeh
+
+
+## Data Mining
+* _Data Mining Concepts and Techniques_ (3rd edition) by Jiawei Han & Micheline Kamber
+* _Data Mining: Practical Machine Learning Tools and Techniques_ (3rd edition) by Ian H. Witten, Eibe Frank & Mark A. Hall
+* _Introduction To Data Mining_ by Pang-Ning Tan, Michael Steinbach, Vipin Kumar
+
+## Natual Language Processing
+* _Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition_ (2nd Edition) by Daniel Jurafsky & James H. Martinin
