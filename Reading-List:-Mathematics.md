@@ -4,7 +4,10 @@
 
 ## Calculus
 * _Calculus_ (9th Edition) by Ron Larson, Bruce H. Edwards
-* [_Elementary Calculus: An Approach Using Infinitesimals_](http://www.math.wisc.edu/~keisler/calc.html) by Jerome H. Keisler 
+* [_Elementary Calculus: An Approach Using Infinitesimals_](http://www.math.wisc.edu/~keisler/calc.html) by Jerome H. Keisler
+
+## Linear Algebra
+* _Matrix Computations_ (3rd Edition) by Gene H. Golub & Charles F. Van Loan
 
 ## Statistics
 * _Statistical Learning Theory_ by Vladimir N. Vapnik
