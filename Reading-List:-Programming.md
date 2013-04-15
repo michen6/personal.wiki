@@ -16,7 +16,7 @@
 * _The Design of Design: Essays from a Computer Scientist_ by Frederick P. Brooks Jr.
 
 ## JAVA
-* _Thinking in Java_ (4th edition) by Bruce Eckel
+* [_Thinking in Java_](http://mindview.net/Books/TIJ4) (4th edition) by Bruce Eckel
 * _Core Java, Volume 1: Fundamentals_ (8th Edition) by Cay S. Horstmann, Gary Cornell
 * _Core Java, Volume 2: Advanced Features_ (8th Edition) by Cay S. Horstmann, Gary Cornell
 * _Effective Java_ (2nd Edition) by Joshua Bloch
