@@ -7,6 +7,7 @@
 * [_An Introduction to the Analysis of Algorithms_](http://aofa.cs.princeton.edu/home/) by Robert Sedgewick & Phillipe Flajolet
 
 ## Computer Programming
+* _The Art of Computer Programming, Volume 1, Fascicle 1: MMIX -- A RISC Computer for the New Millennium_ by Donald E. Knuth
 * _The Art of Computer Programming, Volume 1: Fundamental Algorithms_ (3rd Edition) by Donald E. Knuth
 * _The Art of Computer Programming, Volume 2: Seminumerical Algorithms_ (3rd Edition) by Donald E. Knuth
 * _The Art of Computer Programming, Volume 3: Sorting and Searching_ (2nd Edition) by Donald E. Knuth
