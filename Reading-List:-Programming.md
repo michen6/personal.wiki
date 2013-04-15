@@ -1,6 +1,6 @@
 [The Reading Lists](https://github.com/michen6/Career-Development/wiki#the-reading-lists)
 
-## Algorithms and Data Structure
+## Algorithms and Data Structures
 * [_Algorithms_ (4th Edition)](http://algs4.cs.princeton.edu/home/) by Robert Sedgewick & Kevin Wayne
 
 ## Programming Style
