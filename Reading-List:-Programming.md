@@ -2,6 +2,7 @@
 
 ## Algorithms and Data Structures
 * [_Algorithms_ (4th Edition)](http://algs4.cs.princeton.edu/home/) by Robert Sedgewick & Kevin Wayne
+* _Data Structures and Algorithm Analysis in C++_ (3rd Edition) by Mark A. Weiss
 * [_An Introduction to the Analysis of Algorithms_](http://aofa.cs.princeton.edu/home/) by Robert Sedgewick & Phillipe Flajolet
 
 ## Programming Style
@@ -21,6 +22,7 @@
 * _Core Java, Volume 2: Advanced Features_ (8th Edition) by Cay S. Horstmann, Gary Cornell
 * _Effective Java_ (2nd Edition) by Joshua Bloch
 * [_Introduction to Programming in Java: An Interdisciplinary Approach_](http://introcs.cs.princeton.edu/java/home/) by Robert Sedgewick & Kevin Wayne
+* _Java How to Program_ (9th Edition) by Paul Deitel & Harvey Deitel
 
 ## C++
 * _The C++ Programming Language_ (4th Edition) by Bjarne Stroustrup
