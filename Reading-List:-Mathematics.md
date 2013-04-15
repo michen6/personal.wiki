@@ -15,3 +15,6 @@
 * [_The Elements of Statistical Learning: Data Mining, Inference, and Prediction_](http://www-stat.stanford.edu/~tibs/ElemStatLearn/) (2nd Edition) by Trevor Hastie, Robert Tibshirani & Jerome Friedman
 * [_NIST/SEMATECH e-Handbook of Statistical Methods_](http://www.itl.nist.gov/div898/handbook/index.htm) by NIST
 * _Statistical Pattern Recognition_ (3rd Edition) by Andrew R. Webb, Keith D. Copsey
+
+## Discrete mathematics
+* _An Introduction to Formal Languages and Automata_ (5th Edition) by Peter Linz
