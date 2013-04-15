@@ -2,10 +2,14 @@
 
 ## Programming Style
 * _The art of Readable Code_ by Dustin Boswell & Trevor Foucher
-* _Clean Code_ by Robert C. Martin
+* _Clean Code: A Handbook of Agile Software Craftsmanship_ by Robert C. Martin
+* _The Pragmatic Programmer: From Journeyman to Master_ by Andrew Hunt & David Thomas
+* _The Practice of Programming_ by Brian W. Kernighan, Rob Pike
 
 ## Software Engineering
 * _Design Patterns: Elements of Reusable Object-Oriented Software_ by Erich Gamma, Richard Helm, Ralph Johnson and John Vlissides
+* _Refactoring: Improving the Design of Existing Code_ by Martin Fowler, Kent Beck, John Brant, William Opdyke & Don Roberts
+* _The Design of Design: Essays from a Computer Scientist_ by Frederick P. Brooks Jr.
 
 ## JAVA
 * _Thinking in Java_ (4th edition) by Bruce Eckel
