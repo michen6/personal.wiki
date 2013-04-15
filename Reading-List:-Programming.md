@@ -3,6 +3,7 @@
 ## Algorithms and Data Structures
 * [_Algorithms_ (4th Edition)](http://algs4.cs.princeton.edu/home/) by Robert Sedgewick & Kevin Wayne
 * _Data Structures and Algorithm Analysis in C++_ (3rd Edition) by Mark A. Weiss
+* _Introduction to Algorithms_ by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest & Clifford Stein
 * [_An Introduction to the Analysis of Algorithms_](http://aofa.cs.princeton.edu/home/) by Robert Sedgewick & Phillipe Flajolet
 
 ## Programming Style
