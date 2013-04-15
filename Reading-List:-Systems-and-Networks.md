@@ -12,3 +12,4 @@
 * _Operating Systems Design and Implementation_ (3rd Edition) by Andrew S. Tanenbaum
 * _Modern Operating Systems_ (3rd Edition) by Andrew S. Tanenbaum
 * _Internals and Design Principles_ (7th Edition) by William Stallings
+* _Operating System Concepts_ by Abraham Silberschatz, Peter B. Galvin & Greg Gagne
