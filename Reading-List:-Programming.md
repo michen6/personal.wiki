@@ -7,6 +7,7 @@
 * [_An Introduction to the Analysis of Algorithms_](http://aofa.cs.princeton.edu/home/) by Robert Sedgewick & Phillipe Flajolet
 
 ## Programming Style
+* _Concepts of Programming Languages_ (10th Edition) by Robert W. Sebesta
 * _The art of Readable Code_ by Dustin Boswell & Trevor Foucher
 * _Clean Code: A Handbook of Agile Software Craftsmanship_ by Robert C. Martin
 * _The Pragmatic Programmer: From Journeyman to Master_ by Andrew Hunt & David Thomas
