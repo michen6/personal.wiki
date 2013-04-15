@@ -4,7 +4,7 @@
 * [_Algorithms_ (4th Edition)](http://algs4.cs.princeton.edu/home/) by Robert Sedgewick & Kevin Wayne
 * _Data Structures and Algorithm Analysis in C++_ (3rd Edition) by Mark A. Weiss
 * _Introduction to Algorithms_ by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest & Clifford Stein
-* [_An Introduction to the Analysis of Algorithms_](http://aofa.cs.princeton.edu/home/) by Robert Sedgewick & Phillipe Flajolet
+* [_An Introduction to the Analysis of Algorithms_](http://aofa.cs.princeton.edu/home/) (2nd Edition) by Robert Sedgewick & Phillipe Flajolet
 
 ## Computer Programming
 * _The Art of Computer Programming, Volume 1: Fundamental Algorithms_ (3rd Edition) by Donald E. Knuth
