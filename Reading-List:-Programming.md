@@ -11,11 +11,15 @@
 * _Refactoring: Improving the Design of Existing Code_ by Martin Fowler, Kent Beck, John Brant, William Opdyke & Don Roberts
 * _The Design of Design: Essays from a Computer Scientist_ by Frederick P. Brooks Jr.
 
+# Algorithms and Data Structure
+* [_Algorithms_ (4th Edition)](http://algs4.cs.princeton.edu/home/) by Robert Sedgewick & Kevin Wayne
+
 ## JAVA
 * _Thinking in Java_ (4th edition) by Bruce Eckel
 * _Core Java, Volume 1: Fundamentals_ (8th Edition) by Cay S. Horstmann, Gary Cornell
 * _Core Java, Volume 2: Advanced Features_ (8th Edition) by Cay S. Horstmann, Gary Cornell
 * _Effective Java_ (2nd Edition) by Joshua Bloch
+* [_Introduction to Programming in Java: An Interdisciplinary Approach_](http://introcs.cs.princeton.edu/java/home/) by Robert Sedgewick & Kevin Wayne
 
 ## C++
 * _The C++ Programming Language_ (4th Edition) by Bjarne Stroustrup
