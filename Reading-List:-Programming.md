@@ -6,8 +6,18 @@
 * _Introduction to Algorithms_ by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest & Clifford Stein
 * [_An Introduction to the Analysis of Algorithms_](http://aofa.cs.princeton.edu/home/) by Robert Sedgewick & Phillipe Flajolet
 
-## Programming Style
+## Computer Programming
+* _The Art of Computer Programming, Volume 1: Fundamental Algorithms_ (3rd Edition) by Donald E. Knuth
+* _The Art of Computer Programming, Volume 2: Seminumerical Algorithms_ (3rd Edition) by Donald E. Knuth
+* _The Art of Computer Programming, Volume 3: Sorting and Searching_ (2nd Edition) by Donald E. Knuth
+* _The Art of Computer Programming, Volume 4, Fascicle 0: Introduction to Combinatorial Algorithms and Boolean Functions_ by Donald E. Knuth
+* _The Art of Computer Programming, Volume 4, Fascicle 1: Bitwise Tricks & Techniques; Binary Decision Diagrams_ by Donald E. Knuth
+* _The Art of Computer Programming, Volume 4, Fascicle 2: Generating All Tuples and Permutations_ by Donald E. Knuth
+* _The Art of Computer Programming, Volume 4, Fascicle 3: Generating All Combinations and Partitions_ by Donald E. Knuth
+* _The Art of Computer Programming, Volume 4A: Combinatorial Algorithms, Part 1_ by Donald E. Knuth
 * _Concepts of Programming Languages_ (10th Edition) by Robert W. Sebesta
+
+## Programming Style
 * _The art of Readable Code_ by Dustin Boswell & Trevor Foucher
 * _Clean Code: A Handbook of Agile Software Craftsmanship_ by Robert C. Martin
 * _The Pragmatic Programmer: From Journeyman to Master_ by Andrew Hunt & David Thomas
