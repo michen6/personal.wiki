@@ -1,5 +1,8 @@
 [The Reading Lists](https://github.com/michen6/Career-Development/wiki#the-reading-lists)
 
+## Algorithms and Data Structure
+* [_Algorithms_ (4th Edition)](http://algs4.cs.princeton.edu/home/) by Robert Sedgewick & Kevin Wayne
+
 ## Programming Style
 * _The art of Readable Code_ by Dustin Boswell & Trevor Foucher
 * _Clean Code: A Handbook of Agile Software Craftsmanship_ by Robert C. Martin
@@ -10,9 +13,6 @@
 * _Design Patterns: Elements of Reusable Object-Oriented Software_ by Erich Gamma, Richard Helm, Ralph Johnson and John Vlissides
 * _Refactoring: Improving the Design of Existing Code_ by Martin Fowler, Kent Beck, John Brant, William Opdyke & Don Roberts
 * _The Design of Design: Essays from a Computer Scientist_ by Frederick P. Brooks Jr.
-
-# Algorithms and Data Structure
-* [_Algorithms_ (4th Edition)](http://algs4.cs.princeton.edu/home/) by Robert Sedgewick & Kevin Wayne
 
 ## JAVA
 * _Thinking in Java_ (4th edition) by Bruce Eckel
