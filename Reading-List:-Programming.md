@@ -17,6 +17,7 @@
 * _The Art of Computer Programming, Volume 4, Fascicle 2: Generating All Tuples and Permutations_ by Donald E. Knuth
 * _The Art of Computer Programming, Volume 4, Fascicle 3: Generating All Combinations and Partitions_ by Donald E. Knuth
 * _The Art of Computer Programming, Volume 4, Fascicle 4: Generating All Trees; History of Combinatorial Generation_ by Donald E. Knuth
+* _The Art of Computer Programming, Volume 4B, Pre-fascicle 5A: Mathematical Preliminaries Redux_ by Donald E. Knuth
 * _Concepts of Programming Languages_ (10th Edition) by Robert W. Sebesta
 
 ## Programming Style
