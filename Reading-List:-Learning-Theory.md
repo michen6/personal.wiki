@@ -4,6 +4,7 @@
 * _Machine Learning_ by Tom Mitchell
 * _Machine Learning: An Artificial Intelligence Approach_ by Ryszard S. Michalski, Jaime G. Carbonell, Tom M. Mitchell
 * _Pattern Recognition and Machine Learning_ by Christopher M. Bishop
+* [_Foundations Of Machine Learning_](http://mitpress.mit.edu/books/foundations-machine-learning-0) by Mehryar Mohri, Afshin Rostamizadeh & Ameet Talwalkar
 
 * _Feature Extraction: Foundations and Applications (Studies in Fuzziness and Soft Computing)_ by Isabelle Guyon, Steve Gunn, Masoud Nikravesh, Lofti A. Zadeh
 
