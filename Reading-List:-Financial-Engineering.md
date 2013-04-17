@@ -130,7 +130,7 @@ The following is a list of books suggested to every incoming MFE student at Colu
 * Fortune’s Formula: The Untold Story of the Scientific Betting System That Beat the Casinos and Wall Street
 
 ### PROGRAMMING
-* C++ (ordered by level of difficulty)
+### C++ (ordered by level of difficulty)
 * Problem Solving with C++ (8th Edition) by Walter Savitch
 * C++ How to Program (8th Edition) by Harvey Deitel
 * Absolute C++ (5th Edition) by Walter Savitch
@@ -224,7 +224,7 @@ The following is a list of books suggested to every incoming MFE student at Colu
 * Value at Risk by Philippe Jorion
 * RiskMetrics Technical Document RiskMetrics Group
 * Risk and Asset Allocation by Attilio Meucci
-* SAS/S/S-PLUS
+### SAS/S/S-PLUS
 * The Little SAS Book: A Primer, Fourth Edition by Lora D. Delwiche and Susan J. Slaughter
 * Modeling Financial Time Series with S-PLUS
 * Statistical Analysis of Financial Data in S-PLUS
