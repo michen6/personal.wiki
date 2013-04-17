@@ -9,6 +9,5 @@
 * _Statistical Pattern Recognition_ (3rd Edition) by Andrew R. Webb, Keith D. Copsey
 
 ## Parametric vs Non-Parametric
-* _Nonparametric Statistics for Non-Statisticians: A Step-by-Step Approach_ by Gregory W. Corder & Dale I. Foreman
 
 ## Monte Carlo
