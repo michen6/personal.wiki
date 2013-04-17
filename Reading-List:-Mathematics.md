@@ -9,6 +9,9 @@
 ## Linear Algebra
 * _Matrix Computations_ (3rd Edition) by Gene H. Golub & Charles F. Van Loan
 
+## Models
+* _Introduction to Probability Models_ (10th Edition) by Sheldon M. Ross
+
 ## Statistics
 * _Statistical Learning Theory_ by Vladimir N. Vapnik
 * _Probability and Statistics_ (4th Edition) by Morris H. Degroot and Mark J. Schervish
