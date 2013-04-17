@@ -1,7 +1,7 @@
 ### 刁瑞 Dora 中国科学院数学与系统科学研究院、计算数学与科学工程计算研究所
 * 研究方向: 最优化计算方法
 * 南开大学: 2005-2009
-* [Email](doraemonok@163.com)
+* [Email](emailto:doraemonok@163.com)
 * [weibo](http://weibo.com/diaorui1987)
 * [blog](http://diaorui.net/)
 
