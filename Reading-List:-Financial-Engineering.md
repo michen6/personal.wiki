@@ -171,14 +171,14 @@ The following is a list of books suggested to every incoming MFE student at Colu
 * Python Cookbook
 
 ### FINITE DIFFERENCES
-* Option Pricing: Mathematical Models and Computationby P. Wilmott, J.N. Dewynne, S.D. Howison
-* Pricing Financial Instruments: The Finite Difference Methodby Domingo Tavella, Curt Randall
+* Option Pricing: Mathematical Models and Computation by P. Wilmott, J.N. Dewynne, S.D. Howison
+* Pricing Financial Instruments: The Finite Difference Method by Domingo Tavella, Curt Randall
 * Finite Difference Methods in Financial Engineering: A Partial Differential Equation Approach by Daniel Duffy
 
 ### MONTE CARLO
-* Monte Carlo Methods in Financeby Peter Jäcke (errata available at jaeckel.org)
-* Monte Carlo Methodologies and Applications for Pricing and Risk Management by Bruno Dupire (Editor)
-* Monte Carlo Methods in Financial Engineeringby Paul Glasserman
+* Monte Carlo Methods in Finance by Peter Jäcke (errata available at jaeckel.org)
+* Monte Carlo Methodologies and Applications for Pricing and Risk Management  by Bruno Dupire (Editor)
+* Monte Carlo Methods in Financial Engineering by Paul Glasserman
 * Monte Carlo Frameworks in C++: Building Customisable and High-performance Applications by Daniel J. Duffy and Joerg Kienitz
 
 ### STOCHASTIC CALCULUS
@@ -186,39 +186,39 @@ The following is a list of books suggested to every incoming MFE student at Colu
 * Stochastic Differential Equations: An Introduction with Applications by Bernt Oksendal
 
 ### VOLATILITY
-* Volatility and Correlationby Riccardo Rebonato
-* Volatilityby Robert Jarrow (Editor)
+* Volatility and Correlation by Riccardo Rebonato
+* Volatility by Robert Jarrow (Editor)
 * Volatility Trading by Euan Sinclair
 
 ### INTEREST RATE
-* Interest Rate Models - Theory and Practiceby D. Brigo, F. Mercurio updates available on-line Professional Area of Damiano Brigo's web site
-* Modern Pricing of Interest Rate Derivativesby Riccardo Rebonato
-* Interest-Rate Option Modelsby Riccardo Rebonato
-* Efficient Methods for Valuing Interest Rate Derivativesby Antoon Pelsser
-* Interest Rate Modellingby Nick Webber, Jessica James
+* Interest Rate Models - Theory and Practice by D. Brigo, F. Mercurio updates available on-line Professional Area of Damiano Brigo's web site
+* Modern Pricing of Interest Rate Derivatives by Riccardo Rebonato
+* Interest-Rate Option Models by Riccardo Rebonato
+* Efficient Methods for Valuing Interest Rate Derivatives by Antoon Pelsser
+* Interest Rate Modelling by Nick Webber, Jessica James
 
 ### FX
-* Foreign Exchange Riskby Jurgen Hakala, Uwe Wystup
-* Mathematical Methods For Foreign Exchangeby Alexander Lipton
+* Foreign Exchange Risk by Jurgen Hakala, Uwe Wystup
+* Mathematical Methods For Foreign Exchange by Alexander Lipton
 
 ### STRUCTURED FINANCE
 * The Analysis of Structured Securities: Precise Risk Measurement and Capital Allocation (Hardcover) by Sylvain Raynes and Ann Rutledge
 * Salomon Smith Barney Guide to MBS & ABS, Lakhbir Hayre, Editor
 * Securitization Markets Handbook, Structures and Dynamics of Mortgage- and Asset-backed securities by Stone & Zissu
-* Securitizationby Vinod Kothari
+* Securitization by Vinod Kothari
 * Modeling Structured Finance Cash Flows with Microsoft Excel: A Step-by-Step Guide (good for understanding the basics)
 * Structured Finance Modeling with Object-Oriented VBA (a bit more detailed and advanced than the step by step book)
 
 ### STRUCTURED CREDIT
-* Collateralized Debt Obligationsby Arturo Cifuentes
+* Collateralized Debt Obligations by Arturo Cifuentes
 * An Introduction to Credit Risk Modeling by Bluhm, Overbeck and Wagner (really good read, especially on how to model correlated default events & times)
 * Credit Derivatives Pricing Models: Model, Pricing and Implementation by Philipp J. Schönbucher
 * Credit Derivatives: A Guide to Instruments and Applications by Janet M. Tavakoli
 * Structured Credit Portfolio Analysis, Baskets and CDOs by Christian Bluhm and Ludger Overbeck
 
 ### RISK MANAGEMENT/VAR
-* VAR Understanding and Applying Value at Riskby various authors
-* Value at Riskby Philippe Jorion
+* VAR Understanding and Applying Value at Risk by various authors
+* Value at Risk by Philippe Jorion
 * RiskMetrics Technical Document RiskMetrics Group
 * Risk and Asset Allocation by Attilio Meucci
 * SAS/S/S-PLUS
@@ -228,16 +228,16 @@ The following is a list of books suggested to every incoming MFE student at Colu
 * Modern Applied Statistics with S
 
 ### HANDS ON
-* Implementing Derivative Modelsby Les Clewlow, Chris Strickland
-* The Complete Guide to Option Pricing Formulasby Espen Gaarder Haug
+* Implementing Derivative Models by Les Clewlow, Chris Strickland
+* The Complete Guide to Option Pricing Formulas by Espen Gaarder Haug
 
 ### NOT ENOUGH YET?
-* Energy Derivatives: Pricing and Risk Managementby Les Clewlow, Chris Strickland
-* Hull-White on Derivativesby John Hull, Alan White 1899332456
-* Exotic Options: The State of the Artby Les Clewlow (Editor), Chris Strickland (Editor)
-* Market Modelsby C.O. Alexander
-* Pricing, Hedging, and Trading Exotic Optionsby Israel Nelken
-* Modelling Fixed Income Securities and Interest Rate Optionsby Robert A. Jarrow
-* Black-Scholes and Beyondby Neil A. Chriss
-* Risk Management and Analysis: Measuring and Modelling Financial Riskby Carol Alexander
-* Mastering Risk: Volume 2 - Applications: Your Single-Source Guide to Becoming a Master of Riskby Carol Alexander
+* Energy Derivatives: Pricing and Risk Management by Les Clewlow, Chris Strickland
+* Hull-White on Derivatives by John Hull, Alan White 1899332456
+* Exotic Options: The State of the Art by Les Clewlow (Editor), Chris Strickland (Editor)
+* Market Models by C.O. Alexander
+* Pricing, Hedging, and Trading Exotic Options by Israel Nelken
+* Modelling Fixed Income Securities and Interest Rate Options by Robert A. Jarrow
+* Black-Scholes and Beyond by Neil A. Chriss
+* Risk Management and Analysis: Measuring and Modelling Financial Risk by Carol Alexander
+* Mastering Risk: Volume 2 - Applications: Your Single-Source Guide to Becoming a Master of Risk by Carol Alexander
