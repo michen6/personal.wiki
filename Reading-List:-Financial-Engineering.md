@@ -1,6 +1,6 @@
 * [Columbia MFE suggested reading list](https://github.com/michen6/Career-Development/wiki/Reading-List:-Financial-Engineering#columbia-mfe-suggested-reading-list)
 * [QuantNet Best-selling Books of 2012](https://github.com/michen6/Career-Development/wiki/Reading-List:-Financial-Engineering#quantnet-best-selling-books-of-2012)
-* [Master reading list for Quants, MFE (Financial Engineering) students](https://www.quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/)
+* [Master reading list for Quants, MFE (Financial Engineering) students](https://github.com/michen6/Career-Development/wiki/Reading-List:-Financial-Engineering#master-reading-list-for-quants-mfe-financial-engineering-students)
 
 ## Download
 * [QuantNet International Guide to Financial Engineering Programs](http://d36av5f9zaworl.cloudfront.net/QuantNetGuide.pdf) by QuantNet
