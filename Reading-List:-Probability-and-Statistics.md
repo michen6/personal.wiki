@@ -12,5 +12,13 @@
 * _Statistical Pattern Recognition_ (3rd Edition) by Andrew R. Webb, Keith D. Copsey
 
 ## Bayesian Statistics
+* [_Standford: Stats 270/370: A Course in Bayesian Statistics_](http://www-stat.stanford.edu/~sabatti/) by Chiara Sabatti
+* _Bayesian Statistics: An Introduction_ (3rd edition) by Peter M. Lee
+* _Bayesian Data Analysis_ (2nd Edition) by Andrew Gelman, John B. Carlin, Hal S. Stern & Donald B. Rubin
+* _Understanding Computational Bayesian Statistics_ by William M. Bolstad
+* _A First Course in Bayesian Statistical Methods_ by Peter D. Hoff
+
+## Markov Chain Monte Carlo
+* [_An Introduction to MCMC for Machine Learning_](http://www.cs.princeton.edu/courses/archive/spr06/cos598C/papers/AndrieuFreitasDoucetJordan2003.pdf) by Christophe Andrieu, Nando de Freitas, Arnaud Doucet & Michael I. Jordan
 
 ## Non-parametric Statistics
