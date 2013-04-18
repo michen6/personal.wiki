@@ -11,6 +11,6 @@
 * [_NIST/SEMATECH e-Handbook of Statistical Methods_](http://www.itl.nist.gov/div898/handbook/index.htm) by NIST
 * _Statistical Pattern Recognition_ (3rd Edition) by Andrew R. Webb, Keith D. Copsey
 
-## Parametric vs Non-Parametric
+## Bayesian Statistics
 
-## Monte Carlo
+## Non-parametric Statistics
