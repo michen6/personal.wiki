@@ -1,5 +1,8 @@
-## Models
+## Probabilistic Reasoning
 * _Introduction to Probability Models_ (10th Edition) by Sheldon M. Ross
+* _Probabilistic Reasoning in Intelligent Systems: Networks of Plausible Inference_ by Judea Pearl
+* [_Probabilistic Graphical Models: Principles and Techniques_](http://mitpress.mit.edu/books/probabilistic-graphical-models) by Daphne Koller and Nir Friedman
+
 
 ## Statistics
 * _Statistical Learning Theory_ by Vladimir N. Vapnik
