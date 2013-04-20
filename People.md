@@ -14,3 +14,14 @@
 * [blog](jimliu.net/)
 
 ### Liheng Xu Institute of Automation, Chinese Academy of Sciences (CASIA)
+
+### 杨柳 yangliuy Baidu
+* 北京大学
+* 研究方向：Data Mining, Machine Learning, NLP/IR
+* [weibo](http://weibo.com/yangliupku)
+* [blog](http://blog.csdn.net/yangliuy)
+
+### 张弛原 pluskid CMU
+* 浙江大学: 2005-2009
+* [blog](http://blog.pluskid.org/)
+* [blog](http://freemind.pluskid.org/)
