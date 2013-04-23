@@ -5,6 +5,7 @@
 * _Data Structures and Algorithm Analysis in C++_ (3rd Edition) by Mark A. Weiss
 * [_Introduction to Algorithms_ (3rd Edition)](http://mitpress.mit.edu/books/introduction-algorithms) by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest & Clifford Stein
 * [_An Introduction to the Analysis of Algorithms_ (2nd Edition)](http://aofa.cs.princeton.edu/home/) by Robert Sedgewick & Phillipe Flajolet
+* _Data Structures and Algorithms in Java_ (5th Edition) by Michael T. Goodrich & Roberto Tamassia
 
 ## Computer Programming
 * _The Art of Computer Programming, Volume 1: Fundamental Algorithms_ (3rd Edition) by Donald E. Knuth
