@@ -13,8 +13,6 @@
 ### 刘骥 Jim Baidu
 * [blog](jimliu.net/)
 
-### Liheng Xu Institute of Automation, Chinese Academy of Sciences (CASIA)
-
 ### 杨柳 yangliuy Baidu
 * 北京大学
 * 研究方向：Data Mining, Machine Learning, NLP/IR
