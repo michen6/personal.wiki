@@ -7,6 +7,7 @@
 
 ## Statistics
 * [_All of Statistics: A Concise Course in Statistical Inference_](http://www.stat.cmu.edu/~larry/all-of-statistics/) by Larry Wasserman
+* [_The Elements of Statistical Learning: Data Mining, Inference, and Prediction_] Second Edition by Trevor Hastie & Robert Tibshirani
 * _Statistical Learning Theory_ by Vladimir N. Vapnik
 * _Probability and Statistics_ (4th Edition) by Morris H. Degroot and Mark J. Schervish
 * _Introduction to Mathematical Statistics_ (7th Edition) by Robert V. Hogg, Joeseph McKean & Allen T Craig
