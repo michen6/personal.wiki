@@ -25,3 +25,9 @@
 * 浙江大学: 2005-2009
 * [blog](http://blog.pluskid.org/)
 * [blog](http://freemind.pluskid.org/)
+
+### 董西城 
+* 中科院计算所
+* 人民搜索 （腾讯）
+* weibo: [西成懂](http://www.weibo.com/clseer)
+* blog: [董的博客](http://dongxicheng.org/)
