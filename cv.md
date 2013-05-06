@@ -1,13 +1,13 @@
-# Skills
-## General Programming Languages
+## Skills
+### General Programming Languages
 Java(Maven)
-## Functional Programming Languages
+### Functional Programming Languages
 Scala
-## Other Programming Languages
+### Other Programming Languages
 MATLAB(Octave), R
-## Big Data
+### Big Data
 Hadoop(Pig, Hive, Flume, Mahout)
-## Statistics
+### Statistics
 Excel, SAS, SPSS
-## Version Control
+### Version Control
 CVS, Subversion, Git
