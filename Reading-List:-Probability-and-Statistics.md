@@ -6,6 +6,7 @@
 
 
 ## Statistics
+* _Statistics_ (4th Edition) David Freedman & Robert Pisani & Roger Purves
 * [_All of Statistics: A Concise Course in Statistical Inference_](http://www.stat.cmu.edu/~larry/all-of-statistics/) by Larry Wasserman
 * _Statistical Learning Theory_ by Vladimir N. Vapnik
 * _Probability and Statistics_ (4th Edition) by Morris H. Degroot and Mark J. Schervish
