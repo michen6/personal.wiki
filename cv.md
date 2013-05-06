@@ -1,0 +1,1 @@
+Skills: Java, Scala, MATLAB(Octave), R, Excel, Hadoop(Pig, Hive, Flume, Mahout), SAS, SPSS
