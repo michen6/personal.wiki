@@ -2,6 +2,7 @@
 
 ## Machine Learning
 * _Machine Learning_ by Tom Mitchell
+* [_Introduction to Machine Learning_](http://www.cmpe.boun.edu.tr/~ethem/i2ml2e/index.html) (2nd Edition) by Ethem Alpaydin
 * _Machine Learning: An Artificial Intelligence Approach_ by Ryszard S. Michalski, Jaime G. Carbonell, Tom M. Mitchell
 * _Pattern Recognition and Machine Learning_ by Christopher M. Bishop
 * [_Foundations Of Machine Learning_](http://mitpress.mit.edu/books/foundations-machine-learning-0) by Mehryar Mohri, Afshin Rostamizadeh & Ameet Talwalkar
