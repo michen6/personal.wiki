@@ -14,7 +14,6 @@ Welcome to the Career-Development wiki!
 - [Programming](https://github.com/michen6/Career-Development/wiki/Reading-list:-Programming)
 	- **[Reading]** [Thinking in Java (4th edition)](http://mindview.net/Books/TIJ4) _by Bruce Eckel_
 - [Probability and Statistics](https://github.com/michen6/Career-Development/wiki/Reading-List:-Probability-and-Statistics)
-	- **[Reading]** [All of Statistics: A Concise Course in Statistical Inference]: [My Note](https://github.com/michen6/personal/blob/master/notes/all-of-statistics.md)
-(http://www.stat.cmu.edu/~larry/all-of-statistics/) _by Larry Wasserman_
+	- **[Reading]** [All of Statistics: A Concise Course in Statistical Inference](http://www.stat.cmu.edu/~larry/all-of-statistics/) _by Larry Wasserman_: [My Note](https://github.com/michen6/personal/blob/master/notes/all-of-statistics.md)
 - [Learning Theory](https://github.com/michen6/Career-Development/wiki/Reading-list:-Learning-Theory)
 	- **[To Read]** Pattern Recognition and Machine Learning _by Christopher Bishop_
