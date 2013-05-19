@@ -9,7 +9,7 @@ Welcome to the Career-Development wiki!
 * [Programming](https://github.com/michen6/Career-Development/wiki/Reading-list:-Programming)
 * [Systems and Networks](https://github.com/michen6/Career-Development/wiki/Reading-list:-Systems-and-Networks)
 
-# My suggestion #
+# My Suggestions #
 
 - [Programming](https://github.com/michen6/Career-Development/wiki/Reading-list:-Programming)
 	- **[Reading]** [Thinking in Java (4th edition)](http://mindview.net/Books/TIJ4) _by Bruce Eckel_
