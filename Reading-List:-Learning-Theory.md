@@ -7,7 +7,7 @@
 * Introduction to Machine Learning _by Alex Smola & S.V.N. Vishwanathan_
 * [Introduction to Machine Learning](http://www.cmpe.boun.edu.tr/~ethem/i2ml2e/index.html) (2nd Edition) _by Ethem Alpaydin_
 * Machine Learning: A Probabilistic Perspective _by Kevin P. Murphy_
-* [Foundations Of Machine Learning](http://mitpress.mit.edu/books/foundations-machine-learning-0) _by Mehryar Mohri, Afshin Rostamizadeh & Ameet Talwalkar_
+* [Foundations of Machine Learning](http://mitpress.mit.edu/books/foundations-machine-learning-0) _by Mehryar Mohri, Afshin Rostamizadeh & Ameet Talwalkar_
 * Feature Extraction: Foundations and Applications (Studies in Fuzziness and Soft Computing) _by Isabelle Guyon, Steve Gunn, Masoud Nikravesh, Lofti A. Zadeh_
 
 ## Data Mining
