@@ -11,7 +11,7 @@
 * Feature Extraction: Foundations and Applications (Studies in Fuzziness and Soft Computing) _by Isabelle Guyon, Steve Gunn, Masoud Nikravesh, Lofti A. Zadeh_
 
 ## Data Mining
-* Introduction To Data Mining _by Pang-Ning Tan, Michael Steinbach, Vipin Kumar_
+* Introduction to Data Mining _by Pang-Ning Tan, Michael Steinbach, Vipin Kumar_
 * Data Mining Concepts and Techniques (3rd Edition) _by Jiawei Han & Micheline Kamber_
 * Data Mining: Practical Machine Learning Tools and Techniques (3rd Edition) _by Ian H. Witten, Eibe Frank & Mark A. Hall_
 
@@ -19,4 +19,4 @@
 * Artificial Intelligence: A Modern Approach (3rd Edition) _by Stuart Russell & Peter Norvig_
 
 ## Natual Language Processing
-* Speech And Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition (2nd Edition) _by Daniel Jurafsky & James H. Martinin_
+* Speech and Language Processing - An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition (2nd Edition) _by Daniel Jurafsky & James H. Martinin_
