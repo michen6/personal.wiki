@@ -7,6 +7,9 @@
 * [_Elementary Calculus: An Approach Using Infinitesimals_](http://www.math.wisc.edu/~keisler/calc.html) by Jerome H. Keisler
 
 ## Linear Algebra
+* Linear Algebra and Its Applications (4th Edition) by David C. Lay
+* Linear Algebra and Its Applications (4th Edition) by Gilbert Strang
+* Elementary Linear Algebra (9th Edition) by Howard Anton & Chris Rorres
 * _Matrix Computations_ (3rd Edition) by Gene H. Golub & Charles F. Van Loan
 
 ## Discrete mathematics
