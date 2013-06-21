@@ -1,3 +1,5 @@
+![radar](http://agiledon.github.io/images/2013/04/reading-radar.jpg)
+
 ## Coding Practice | 编程实践 ##
 
 ### 基础篇 ###
