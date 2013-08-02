@@ -1,0 +1,3 @@
+* [面对诱惑，你失控了吗 When you confront temptations](https://github.com/michen6/personal/wiki/%E3%80%90%E8%BD%AC%E3%80%91%E9%9D%A2%E5%AF%B9%E8%AF%B1%E6%83%91%EF%BC%8C%E4%BD%A0%E5%A4%B1%E6%8E%A7%E4%BA%86%E5%90%97-When-you-confront-temptations)
+* [对诱惑说“不” How to build willpower](https://github.com/michen6/personal/wiki/%E3%80%90%E8%BD%AC%E3%80%91%E5%AF%B9%E8%AF%B1%E6%83%91%E8%AF%B4%E2%80%9C%E4%B8%8D%E2%80%9D-How-to-build-willpower)
+* [意志力：科学的励志和励志的科学](https://github.com/michen6/personal/wiki/%E3%80%90%E8%BD%AC%E3%80%91%E6%84%8F%E5%BF%97%E5%8A%9B%EF%BC%9A%E7%A7%91%E5%AD%A6%E7%9A%84%E5%8A%B1%E5%BF%97%E5%92%8C%E5%8A%B1%E5%BF%97%E7%9A%84%E7%A7%91%E5%AD%A6)
