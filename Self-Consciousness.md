@@ -47,3 +47,13 @@
 1. 以输出为重心，不断积累输出。没有输出的任务都将被忽略，没有积累的方向永远不会成功。
 
 1. 身心一致，所想即所做。说道都是轻而易举的，只有践行自己的所说所想才能作为证明。
+
+Success is my only option,
+
+failure's not.
+
+You only get one shot,
+
+do not miss your chance to blow,
+
+This opportunity comes once in a lifetime yo.
