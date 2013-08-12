@@ -1,19 +1,9 @@
-Welcome to the Career-Development wiki!
+Welcome to the Personal wiki!
 
-# The Reading Lists #
-* [Financial Engineering](https://github.com/michen6/Career-Development/wiki/Reading-List:-Financial-Engineering)
-* [Interviews and Career Guides](https://github.com/michen6/Career-Development/wiki/Reading-List:-Interviews-and-Career-Guides)
-* [Learning Theory](https://github.com/michen6/Career-Development/wiki/Reading-list:-Learning-Theory)
-* [Mathematics](https://github.com/michen6/Career-Development/wiki/Reading-list:-Mathematics)
-* [Probability and Statistics](https://github.com/michen6/Career-Development/wiki/Reading-List:-Probability-and-Statistics)
-* [Programming](https://github.com/michen6/Career-Development/wiki/Reading-list:-Programming)
-* [Systems and Networks](https://github.com/michen6/Career-Development/wiki/Reading-list:-Systems-and-Networks)
+[【Topic】人生感悟](https://github.com/michen6/personal/wiki/%E3%80%90Topic%E3%80%91%E4%BA%BA%E7%94%9F%E6%84%9F%E6%82%9F)
 
-# My Suggestions #
+[【Topic】日常养生](https://github.com/michen6/personal/wiki/%E3%80%90Topic%E3%80%91%E6%97%A5%E5%B8%B8%E5%85%BB%E7%94%9F)
 
-- [Programming](https://github.com/michen6/Career-Development/wiki/Reading-list:-Programming)
-	- **[Reading]** [Thinking in Java (4th edition)](http://mindview.net/Books/TIJ4) _by Bruce Eckel_
-- [Probability and Statistics](https://github.com/michen6/Career-Development/wiki/Reading-List:-Probability-and-Statistics)
-	- **[Reading]** [All of Statistics: A Concise Course in Statistical Inference](http://www.stat.cmu.edu/~larry/all-of-statistics/) _by Larry Wasserman_: [My Note](https://github.com/michen6/personal/blob/master/notes/all-of-statistics.md)
-- [Learning Theory](https://github.com/michen6/Career-Development/wiki/Reading-list:-Learning-Theory)
-	- **[To Read]** Pattern Recognition and Machine Learning _by Christopher Bishop_
+[【Topic】面对诱惑](https://github.com/michen6/personal/wiki/%E3%80%90Topic%E3%80%91%E9%9D%A2%E5%AF%B9%E8%AF%B1%E6%83%91)
+
+[【Topic】阅读书单](https://github.com/michen6/personal/wiki/%E3%80%90Topic%E3%80%91%E9%98%85%E8%AF%BB%E4%B9%A6%E5%8D%95)
