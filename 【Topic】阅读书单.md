@@ -7,6 +7,11 @@
 * [Programming](https://github.com/michen6/Career-Development/wiki/Reading-list:-Programming)
 * [Systems and Networks](https://github.com/michen6/Career-Development/wiki/Reading-list:-Systems-and-Networks)
 
+### 其他书单 ###
+
+[【转】ThoughtWorks程序员书单](https://github.com/michen6/personal/wiki/%E3%80%90%E8%BD%AC%E3%80%91ThoughtWorks%E7%A8%8B%E5%BA%8F%E5%91%98%E4%B9%A6%E5%8D%95)
+[【转】机器学习书单](https://github.com/michen6/personal/wiki/%E3%80%90%E8%BD%AC%E3%80%91%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B9%A6%E5%8D%95)
+
 ### My Suggestions ###
 
 - [Programming](https://github.com/michen6/Career-Development/wiki/Reading-list:-Programming)
