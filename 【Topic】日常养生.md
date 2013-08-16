@@ -10,6 +10,9 @@
 	* 黄：脾
 	* 白：肺
 	* 黑：肾
+* [【转】武国忠：养生小窍门](https://github.com/michen6/personal/wiki/%E3%80%90%E8%BD%AC%E3%80%91%E6%AD%A6%E5%9B%BD%E5%BF%A0%EF%BC%9A%E5%85%BB%E7%94%9F%E5%B0%8F%E7%AA%8D%E9%97%A8)
+* [【转】武国忠：承山，消除困扰现代人的“最大顽证”](https://github.com/michen6/personal/wiki/%E3%80%90%E8%BD%AC%E3%80%91%E6%AD%A6%E5%9B%BD%E5%BF%A0%EF%BC%9A%E6%89%BF%E5%B1%B1%EF%BC%8C%E6%B6%88%E9%99%A4%E5%9B%B0%E6%89%B0%E7%8E%B0%E4%BB%A3%E4%BA%BA%E7%9A%84%E2%80%9C%E6%9C%80%E5%A4%A7%E9%A1%BD%E8%AF%81%E2%80%9D)
+* [【转】体内湿气重怎样祛除](https://github.com/michen6/personal/wiki/%E3%80%90%E8%BD%AC%E3%80%91%E4%BD%93%E5%86%85%E6%B9%BF%E6%B0%94%E9%87%8D%E6%80%8E%E6%A0%B7%E7%A5%9B%E9%99%A4)
 * [【转】祛湿健脾：薏米红豆粥](https://github.com/michen6/personal/wiki/%E3%80%90%E8%BD%AC%E3%80%91%E7%A5%9B%E6%B9%BF%E5%81%A5%E8%84%BE%EF%BC%9A%E8%96%8F%E7%B1%B3%E7%BA%A2%E8%B1%86%E7%B2%A5)
 * [健康食谱](https://github.com/michen6/personal/wiki/%E5%81%A5%E5%BA%B7%E9%A3%9F%E8%B0%B1)
 * [脾](https://github.com/michen6/personal/wiki/%E8%84%BE)
