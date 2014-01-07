@@ -1,0 +1,5 @@
+http://ic.epfl.ch/artificial-intelligence-and-machine-learning
+
+The modern world is full of artificial, abstract environments that challenge our natural intelligence. The goal of our research is to develop Artificial Intelligence that gives people the capability to master these challenges, ranging from formal methods for automated reasoning to interaction techniques that stimulate truthful elicitation of preferences and opinions. Another aspect is characterizing human intelligence and cognitive science, with applications in human-computer interaction and computer animation.
+
+Machine Learning aims to automate the statistical analysis of large complex datasets by adaptive computing. A core strategy to meet growing demands of science and applications, it provides a data-driven basis for automated decision making and probabilistic reasoning. Machine learning applications at EPFL range from natural language and image processing to scientific imaging as well as computational neuroscience.
