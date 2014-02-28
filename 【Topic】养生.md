@@ -10,6 +10,8 @@
 	* 黄：脾
 	* 白：肺
 	* 黑：肾
+* [【转】五季养生：春夏秋冬四季养生法则]
+(https://github.com/michen6/personal/wiki/%E3%80%90%E8%BD%AC%E3%80%91%E4%BA%94%E5%AD%A3%E5%85%BB%E7%94%9F%EF%BC%9A%E6%98%A5%E6%9A%96%E5%A4%8F%E7%A7%8B%E5%86%AC%E5%9B%9B%E5%AD%A3%E5%85%BB%E7%94%9F%E6%B3%95%E5%88%99)
 * [健康食谱](https://github.com/michen6/personal/wiki/%E5%81%A5%E5%BA%B7%E9%A3%9F%E8%B0%B1)
 * [【转】武国忠：养生小窍门](https://github.com/michen6/personal/wiki/%E3%80%90%E8%BD%AC%E3%80%91%E6%AD%A6%E5%9B%BD%E5%BF%A0%EF%BC%9A%E5%85%BB%E7%94%9F%E5%B0%8F%E7%AA%8D%E9%97%A8)
 * [【转】武国忠：承山，消除困扰现代人的“最大顽证”](https://github.com/michen6/personal/wiki/%E3%80%90%E8%BD%AC%E3%80%91%E6%AD%A6%E5%9B%BD%E5%BF%A0%EF%BC%9A%E6%89%BF%E5%B1%B1%EF%BC%8C%E6%B6%88%E9%99%A4%E5%9B%B0%E6%89%B0%E7%8E%B0%E4%BB%A3%E4%BA%BA%E7%9A%84%E2%80%9C%E6%9C%80%E5%A4%A7%E9%A1%BD%E8%AF%81%E2%80%9D)
