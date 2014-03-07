@@ -4,7 +4,7 @@
 * A First Encounter in Machine Learning
 * A Modern Approach to Regression with R
 * All of Statistics A Concise Course in Statistical Inference
-* An Introduction to Statistical Learning
+* **An Introduction to Statistical Learning** _by Hastie_
 * An Overview of Machine Learning
 * Computer Manual in MATLAB to accompany Pattern Classification
 * Customer Segmentation and Clustering Using SAS Enterprise Miner
@@ -13,7 +13,7 @@
 * Elements of Statistical Learning
 * Encyclopedia of Machine Learning
 * Handbook of Statistical Analysis and Data Mining Applications
-* Introduction to Machine Learning_Alex Smola
+* Introduction to Machine Learning
 * Introduction to Nonparametric Estimation
 * Learning Deep Architectures for AI
 * Machine Learning A Probabilistic Perspective
@@ -22,7 +22,7 @@
 * Machine Learning in Action
 * Matrix Methods in Data Mining and Pattern Recognition
 * Online Learning and Online Convex Optimization
-* Pattern Classification
+* **Pattern Classification** _by Duda_
 * Scaling up Machine Learning
 * Statistical Learning Theory
 * Statistical Pattern Recognition
@@ -35,7 +35,7 @@
 * An Introduction to Data Science
 * Beautiful Visualization
 * Analyzing the Analyzers
-* Big Data - a Revolution That Will Transform How We Live, Work, and Think
+* Big Data a Revolution That Will Transform How We Live, Work, and Think
 * Big Data For Dummies
 * Big Data Analytics Using Splunk
 * Bigger Data for Marketing and Customer Intelligence
@@ -64,16 +64,16 @@
 * Understanding Big Data - Analytics for Enterprise Class Hadoop and Streaming Data
 * 大数据 互联网大规模数据挖掘与分布式处理
 * 大数据时代的历史机遇 产业变革与数据科学
-* 理解大数据  企业级Hadoop和流数据分析
+* 理解大数据 企业级Hadoop和流数据分析
 * 数据挖掘 实用案例分析
 * 数据挖掘与R语言 
 * 数据挖掘与数据化运营实战 思路 方法 技巧与应用
 
 ### Mathematics
-* Calculus
+* **Calculus** _by Stewart_
 * Calculus with Differential Equations 11E 
 * Concrete Mathematics
-* Convex Optimization
+* **Convex Optimization**
 * Elementary Calculus - An Infinitestimal Approach
 * Essential Calculus
 * Introduction to Linear Algebra
@@ -97,7 +97,7 @@
 
 ### Programming
 * Beautiful Code
-* Algorithms 4th Edition
+* **Algorithms 4E** by Sedgewick
 * Algorithms and Data Structures
 * Algorithms Unlocked
 * C++ Programming Program Design Including Data Structures 6E
