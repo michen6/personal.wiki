@@ -1,4 +1,4 @@
-Machine Learning
+### Machine Learning
 * A Course in Machine Learning
 * A First Course in Bayesian Statistical Methods
 * A First Encounter in Machine Learning
@@ -31,7 +31,7 @@ Machine Learning
 * The Nature of Statistical Learning Theory
 * 统计学习理论的本质
 
-Data Science
+### Data Science
 * An Introduction to Data Science
 * Beautiful Visualization
 * Analyzing the Analyzers
@@ -69,7 +69,7 @@ Data Science
 * 数据挖掘与R语言 
 * 数据挖掘与数据化运营实战 思路 方法 技巧与应用
 
-Mathematics
+### Mathematics
 * Calculus
 * Calculus with Differential Equations 11E 
 * Concrete Mathematics
@@ -95,7 +95,7 @@ Mathematics
 * 非参数统计教程
 * 概率论与数理统计
 
-Programming
+### Programming
 * Beautiful Code
 * Algorithms 4th Edition
 * Algorithms and Data Structures
@@ -131,7 +131,7 @@ Programming
 * 数据结构与算法分析 Java语言描述
 * 算法竞赛入门经典
 
-Tools
+### Tools
 * Pro Hadoop
 * Pro Puppet
 * Code Generation In Action
