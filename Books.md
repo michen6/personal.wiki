@@ -73,7 +73,7 @@
 * **Calculus** _by Stewart_
 * Calculus with Differential Equations 11E 
 * Concrete Mathematics
-* **Convex Optimization**
+* **Convex Optimization** _by Stephen Boyd_
 * Elementary Calculus - An Infinitestimal Approach
 * Essential Calculus
 * Introduction to Linear Algebra
@@ -97,7 +97,7 @@
 
 ### Programming
 * Beautiful Code
-* **Algorithms 4E** by Sedgewick
+* **Algorithms 4E** _by Sedgewick_
 * Algorithms and Data Structures
 * Algorithms Unlocked
 * C++ Programming Program Design Including Data Structures 6E
@@ -129,11 +129,9 @@
 * Thinking In Java 4E
 * C语言程序设计
 * 数据结构与算法分析 Java语言描述
-* 算法竞赛入门经典
+* 算法竞赛 入门经典
 
 ### Tools
-* Pro Hadoop
-* Pro Puppet
 * Code Generation In Action
 * GNU Make
 * Implementing Splunk Big Data Reporting and Development for Operational Intelligence
@@ -150,8 +148,8 @@
 
 ### Computer Science
 * 4th Paradigm
-* Aritificial  Intelligence - A Modern Approach 3E
-* An Introduction to Information Retrival
+* Artificial Intelligence - A Modern Approach 3E
+* An Introduction to Information Retrieval
 * Applied Smoothing Techniques
 * An Introduction to Distributed Processing
 * Distributed Systems An Algorithmic Approach
