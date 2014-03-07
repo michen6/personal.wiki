@@ -147,3 +147,22 @@
 * Pro Puppet
 * The Architecture of Open Source Applications
 * The Linux Command Line A Complete Introduction
+
+### Computer Science
+* 4th Paradigm
+* Aritificial  Intelligence - A Modern Approach 3E
+* An Introduction to Information Retrival
+* Applied Smoothing Techniques
+* An Introduction to Distributed Processing
+* Distributed Systems An Algorithmic Approach
+* Foundations of Computer Science
+* Graphs, Networks and Algorithms
+* Information Theory
+* Introduction to Distributed Algorithms
+* Introduction to Parallel Computing
+* High Performance Datacenter Networks
+* The Datacenter as a Computer
+* Operating System Concepts 9E
+* Principles of Computer System Design An Introduction
+* Structure and Interpretation of Computer Programs
+* 分布式系统 概念与设计
