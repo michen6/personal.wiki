@@ -1,4 +1,4 @@
-R
+## R
 
 Computing for Data Analysis _by Roger D. Peng_ (Johns Hopkins University)
 
@@ -10,7 +10,7 @@ Data Analysis _by Jeff Leek_ (Johns Hopkins Univeirsity)
 
 Statistical Learning _by Trevor Hastie_ (Stanford University)
 
-Python
+## Python
 
 Coding the Matrix: Linear Algebra through Computer Science Applications _by Philip Klein_ (Brown University)
 
@@ -20,7 +20,9 @@ Natural Language Processing _by Michael Collins_ (Columbia University)
 
 Web Intelligence and Big Data _by Dr. Gautam Shroff_ (Indian Institute of Technology Delhi)
 
-MATLAB
+Data Analysis with Open Source Tools _by Philipp K. Janert_ (O'Reilly)
+
+## MATLAB
 
 Computational Methods for Data Analysis _by Nathan Kutz_ (University of Washington)
 
@@ -28,6 +30,6 @@ Machine Learning _by Andrew Ng_ (Stanford University)
 
 Convex Optimization _by Stephen Boyd_ (Stanford University)
 
-Java
+## Java
 
 Algorithm I, II _by Wayne Sedgewick_ (Stanford University)
