@@ -32,4 +32,4 @@ Convex Optimization _by Stephen Boyd_ (Stanford University)
 
 ## Java
 
-Algorithm I, II _by Wayne Sedgewick_ (Stanford University)
+Algorithm I, II _by Robert Sedgewick and Kevin Wayne_ (Stanford University)
